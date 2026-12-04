@@ -1,0 +1,2 @@
+# mindwile
+Webbplatsen för Mindwile
